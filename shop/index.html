@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кофейня «Пар» — кофе и выпечка на набережной</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,"Times New Roman",serif;background:#f6f1e7;color:#2b2118}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;border-bottom:1px solid #e4d8c3}
+.logo{font-size:26px;font-weight:700;letter-spacing:1px}
+nav a{margin-left:22px;color:#6b4f35;text-decoration:none}
+.hero{padding:70px 6vw 40px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:48px;line-height:1.1;margin:0 0 18px}
+.hero p{font-size:19px;color:#6b4f35;max-width:520px}
+.card{background:#fff;border-radius:16px;padding:26px;box-shadow:0 10px 30px rgba(60,40,20,.08)}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:30px 6vw 60px}
+.item{background:#fff;border-radius:14px;padding:20px}
+.item h3{margin:0 0 6px}
+.price{color:#a0763d;font-weight:700}
+footer{padding:26px 6vw;color:#8a7358;border-top:1px solid #e4d8c3}
+@media(max-width:800px){.hero,.menu{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Паръ</div>
+  <nav><a href="#">Меню</a><a href="#">О нас</a><a href="#">Контакты</a></nav>
+</header>
+<section class="hero">
+  <div>
+    <h1>Кофе, который пахнет утром</h1>
+    <p>Свежеобжаренное зерно, домашняя выпечка и тишина набережной. Заходите завтракать, работать и просто греться.</p>
+  </div>
+  <div class="card">
+    <h3>Сегодня в меню</h3>
+    <p>Фильтр V60 — <span class="price">240 ₽</span></p>
+    <p>Раф на топлёном молоке — <span class="price">290 ₽</span></p>
+    <p>Круассан с миндалём — <span class="price">160 ₽</span></p>
+  </div>
+</section>
+<section class="menu">
+  <div class="item"><h3>Эспрессо</h3><p>Крепкий, честный, без сахара.</p><span class="price">170 ₽</span></div>
+  <div class="item"><h3>Капучино</h3><p>С плотной пенкой и лёгкой горчинкой.</p><span class="price">220 ₽</span></div>
+  <div class="item"><h3>Сицилийский лимонад</h3><p>Для тех, кто не пьёт кофе.</p><span class="price">210 ₽</span></div>
+</section>
+<footer>© 2024 Кофейня «Паръ». Набережная, 7.</footer>
+</body>
+</html>
